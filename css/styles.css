@@ -2038,15 +2038,15 @@ nav.scrolled {
 
 .partners-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 3rem;
-    max-width: 1000px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
 .partner-card {
     background: hsl(220, 100%, 94%);
-    padding: 3rem;
+    padding: 2.5rem;
     border-radius: 8px;
     transition: transform 0.3s ease;
     cursor: pointer;
@@ -2771,6 +2771,12 @@ input:checked + .slider:before {
 
 /* Responsive - Tablet */
 @media (max-width: 1024px) {
+    /* Partners Tablet: stack cards, three columns get too narrow */
+    .partners-grid {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+    }
+
     .nav-links, .nav-cta {
         display: none;
     }

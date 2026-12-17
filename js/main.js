@@ -857,8 +857,8 @@
                 'partners.fightershop.role': 'Ausrüstungspartner & Content Creator',
                 'partners.mcdonalds.desc': 'Stolze, durch Sprothilfe erzeugte, Partnerschaft. Sie unterstützen meine sportliche Reise und ich halte während der Saison engen Kontakt mit meiner Patin.',
                 'partners.mcdonalds.role': 'Athletenpartnerschaft via Sporthilfe',
-                'partners.safedrive.desc': 'Safe Drive unterstützt mich finanziell und hilft mir, die Kosten für Training, Wettkämpfe und Reisen auf meinem Weg an die Spitze zu decken.',
-                'partners.safedrive.role': 'Sponsor',
+                'partners.drivesafe.desc': 'Drive Safe unterstützt mich finanziell und hilft mir, die Kosten für Training, Wettkämpfe und Reisen auf meinem Weg an die Spitze zu decken.',
+                'partners.drivesafe.role': 'Sponsor',
 
                 // Contact
                 'contact.title': 'Lass uns verbinden',
